@@ -83,8 +83,8 @@ function updateFit(){
  el('oc-msg').className=x.ok?'oc-good':'oc-note';
 }
 el('oc-code').addEventListener('input',updateFit);
-el('oc-code').addEventListener('change',e=>{updateFit();if(e&&e.isTrusted)fitEv()});const fitEv=()=>{try{if(!el('oc-code').value.trim())return;const r=el('oc-match').hidden?'not_listed':'listed';const k='afd_e:fit_check:'+location.pathname+':'+r;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');if(typeof window.gtag==='function')window.gtag('event','fit_check',{tool_id:'oral',result:r})}catch(e){}};
-for(const b of root.querySelectorAll('[data-pick]'))b.addEventListener('click',e=>{el('oc-code').value=b.dataset.pick;updateFit();if(e&&e.isTrusted)fitEv()});
+el('oc-code').addEventListener('change',e=>{updateFit();if(e&&e.isTrusted)fitEv('input')});const fitEv=src=>{try{if(!el('oc-code').value.trim())return;const r=el('oc-match').hidden?'not_listed':'listed';const k='afd_e:fit_check:'+location.pathname+':'+src+':'+r;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');if(typeof window.gtag==='function')window.gtag('event','fit_check',{tool_id:'oral',result:r,source:src})}catch(e){}};
+for(const b of root.querySelectorAll('[data-pick]'))b.addEventListener('click',e=>{el('oc-code').value=b.dataset.pick;updateFit();if(e&&e.isTrusted)fitEv('example')});
 function validate(){
  let raw=inputs.map(id=>el(id).value.trim()),warning='';
  raw.forEach((v,i)=>{

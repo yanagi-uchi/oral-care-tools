@@ -39,7 +39,7 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/oral-care-tools",
- "build_id": "f0fd3791316f9141",
+ "build_id": "8a4c2663a8eb5f76",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -52,7 +52,7 @@
   "assets/style.css": "6627471761d2ff6873304fb84e3d75b2795a88d7c921013ff485ec9d03edd455",
   "assets/t.js": "2cf7ddddf05497e274f9d72746a5d9bd7f270ca47dc372079890c0b0c092e901",
   "changelog/index.html": "1ba169bac3af40809b8d6dbb247baa96674e6a8d24e331681e8a5d89396b7790",
-  "index.html": "e94a40653612701dca89ae0777f2f81258708ea388f4ca2a6a26db6c14447390",
+  "index.html": "85b247ada6fc46608bb0c36880845de83047e3f87aa9d8de41dfea30906acf6f",
   "privacy/index.html": "94a36e3b429e64ced3ad0eeb253851650732f1ddb3236517c1a666fe40595466",
   "robots.txt": "77d2675aa096da42b39271cfb5746fe32569679a4b7314bf8c5e5feddb54d07f",
   "sitemap.xml": "697e0778a4a1448a5af15b8043cfa2f4ba625f724cef496e8740541491775f7a"
