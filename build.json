@@ -1,0 +1,64 @@
+{
+ "articles": {
+  "oral-m366-01": {
+   "cited": [
+    "fit",
+    "total",
+    "small",
+    "catalog",
+    "fit",
+    "fit",
+    "catalog"
+   ],
+   "links": [],
+   "offers": [],
+   "path": "a/doltz-ew0810-ew0800/index.html",
+   "sources": [
+    "total",
+    "small",
+    "fit",
+    "catalog"
+   ],
+   "url_path": "a/doltz-ew0810-ew0800/"
+  },
+  "oral-m366-02": {
+   "cited": [
+    "total",
+    "small",
+    "catalog"
+   ],
+   "links": [],
+   "offers": [],
+   "path": "a/brush-pack-cost/index.html",
+   "sources": [
+    "catalog",
+    "total",
+    "small"
+   ],
+   "url_path": "a/brush-pack-cost/"
+  }
+ },
+ "base_url": "https://yanagi-uchi.github.io/oral-care-tools",
+ "build_id": "60ce8d7265af441c",
+ "env": "PUBLIC",
+ "files": {
+  ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "404.html": "71b032a946fcfb793a32f296147da9048f79ae3bdac8eddfe20e2f6515ff256a",
+  "a/brush-pack-cost/index.html": "5dede9b883ee9a6d6dffa3bc465acee9275d11a757af69b3bb26ccdb89cd7138",
+  "a/doltz-ew0810-ew0800/index.html": "f68e8bd82e628ca60ce1ad4591bbc240dfd2f3ce65df7f636d750bcaffc51e73",
+  "about/index.html": "a46b0b33d3804504feda18ebb9ab74b7ae9a1cfc60b42fe0b72e73c95b058cf1",
+  "ad-policy/index.html": "c2757e5ebb414b3410212a4a899271a9a1d8b84bd0fc2018d47ef40bbe1c615a",
+  "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
+  "assets/style.css": "6627471761d2ff6873304fb84e3d75b2795a88d7c921013ff485ec9d03edd455",
+  "assets/t.js": "2cf7ddddf05497e274f9d72746a5d9bd7f270ca47dc372079890c0b0c092e901",
+  "changelog/index.html": "897c4b92daefb3eb66a1d00a5a80f3540899cfb8ff1df94152d092dc2e100e24",
+  "index.html": "8a36792820db4f38d35332a7e2d1e2633a830cd11a9d31ea52dbd128d0ec9816",
+  "privacy/index.html": "7a812c76312deab279b04fa3cf3ad433127df356fd0f89e89c512bc7fe5178f1",
+  "robots.txt": "77d2675aa096da42b39271cfb5746fe32569679a4b7314bf8c5e5feddb54d07f",
+  "sitemap.xml": "697e0778a4a1448a5af15b8043cfa2f4ba625f724cef496e8740541491775f7a"
+ },
+ "prices": null,
+ "schema": "affiliate-desk-build/1",
+ "site_id": "oral",
+ "tools": []
+}
